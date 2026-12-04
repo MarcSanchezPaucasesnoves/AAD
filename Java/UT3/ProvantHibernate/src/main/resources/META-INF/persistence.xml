@@ -6,6 +6,9 @@
         <description>descripcio</description>
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
         <class>model.Empleat</class>
+        <class>model.Adreca</class>
+        <class>model.Usuari</class>
+        <class>model.Tasca</class>
 
         <properties>
             <!-- database connection -->
