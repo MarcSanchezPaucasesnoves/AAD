@@ -71,12 +71,12 @@ public class Main {
             // 8) merge (Segons l'ús es pot fer un update o un insert)
 
             //Empleat empleat = new Empleat(2, "Maria", LocalDate.of(1999, 1, 1), 34000);
-            //Empleat empleat_merged = manager.merge(empleat);
+            //Empleat empleat_merged = manager.merge(empleat); // farà update
             //IO.println(empleat);
             //IO.println(empleat_merged);
 
             //Empleat empleat2 = new Empleat(22, "Joan", LocalDate.of(2000, 1, 1), 34000);
-            //Empleat empleat2_merged = manager.merge(empleat2);
+            //Empleat empleat2_merged = manager.merge(empleat2); // farà insert
             //IO.println(empleat2);
             //IO.println(empleat2_merged);
 
@@ -115,12 +115,20 @@ public class Main {
             //IO.println(adreca.getUsuari());
 
             // 12) relacions 1:N
-            Tasca tasca =manager.find(Tasca.class, 'B');
-            IO.println(tasca);
+            //Tasca tasca =manager.find(Tasca.class, 'B');
+            //IO.println(tasca);
 
+            //Usuari usuari = manager.find(Usuari.class, 10);
+            //IO.println(usuari);
+            //usuari.getTasques().forEach(System.out::println);
+
+
+            // 13) relacions N:M
             Usuari usuari = manager.find(Usuari.class, 10);
-            IO.println(usuari);
-            usuari.getTasques().forEach(System.out::println);
+            usuari.getProductesComprats().forEach(System.out::println);
+
+
+
 
 
             IO.println("Abans del commit");

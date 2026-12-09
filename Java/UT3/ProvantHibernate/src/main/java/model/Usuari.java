@@ -14,6 +14,11 @@ public class Usuari {
     private Adreca adreca;
     @OneToMany(mappedBy = "usuari")
     private List<Tasca> tasques;
+    @ManyToMany
+    @JoinTable(name = "COMPRA",
+    joinColumns = @JoinColumn(name = "usuari", referencedColumnName = "idUsuari"),
+    inverseJoinColumns = @JoinColumn(name = "producte", referencedColumnName = "referencia"))
+    private List<Producte> productesComprats;
 
     public Usuari() {
 
@@ -52,6 +57,7 @@ public class Usuari {
     public List<Tasca> getTasques() {
         return tasques;
     }
+
 
     @Override
     public String toString() {

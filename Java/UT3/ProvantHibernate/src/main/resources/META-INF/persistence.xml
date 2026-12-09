@@ -9,6 +9,7 @@
         <class>model.Adreca</class>
         <class>model.Usuari</class>
         <class>model.Tasca</class>
+        <class>model.Producte</class>
 
         <properties>
             <!-- database connection -->
