@@ -10,6 +10,8 @@
         <class>model.Usuari</class>
         <class>model.Tasca</class>
         <class>model.Producte</class>
+        <class>model.Capitol</class>
+        <class>model.Episodi</class>
 
         <properties>
             <!-- database connection -->

@@ -1,10 +1,7 @@
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.Persistence;
-import model.Adreca;
-import model.Empleat;
-import model.Tasca;
-import model.Usuari;
+import model.*;
 
 import java.time.LocalDate;
 import java.util.logging.Level;
@@ -124,11 +121,21 @@ public class Main {
 
 
             // 13) relacions N:M
-            Usuari usuari = manager.find(Usuari.class, 10);
-            usuari.getProductesComprats().forEach(System.out::println);
+            //Usuari usuari = manager.find(Usuari.class, 10);
+            //usuari.getProductesComprats().forEach(System.out::println);
+
+            //Producte producte = manager.find(Producte.class, "FUS");
+            //IO.println(producte);
+            //producte.getCompratPer().forEach(System.out::println);
+
+            // 14) claus primàries compostes (Es necessita posar Serializable, Embeddable i EmbeddedId)         Manera 1
+            //Capitol capitol = manager.find(Capitol.class, new CapitolPK(1, 3));
+            //IO.println(capitol);
 
 
-
+            // 14) altre manera de fer-ho           Manera 2
+            Episodi episodi = manager.find(Episodi.class, new EpisodiPK(1, 3));
+            IO.println(episodi);
 
 
             IO.println("Abans del commit");

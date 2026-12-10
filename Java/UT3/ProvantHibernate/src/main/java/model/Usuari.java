@@ -58,6 +58,13 @@ public class Usuari {
         return tasques;
     }
 
+    public List<Producte> getProductesComprats() {
+        return productesComprats;
+    }
+
+    public void setProductesComprats(List<Producte> productesComprats) {
+        this.productesComprats = productesComprats;
+    }
 
     @Override
     public String toString() {

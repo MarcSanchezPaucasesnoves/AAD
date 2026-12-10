@@ -2,7 +2,9 @@ package model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToMany;
 
+import java.util.List;
 import java.util.Objects;
 
 @Entity
@@ -11,6 +13,8 @@ public class Producte {
     private String referencia;
     private String nom;
     private String descripcio;
+    @ManyToMany(mappedBy = "productesComprats")
+    private List<Usuari> compratPer;
 
     public Producte() {
     }
@@ -52,6 +56,14 @@ public class Producte {
                 ", nom='" + nom + '\'' +
                 ", descripcio='" + descripcio + '\'' +
                 '}';
+    }
+
+    public List<Usuari> getCompratPer() {
+        return compratPer;
+    }
+
+    public void setCompratPer(List<Usuari> compratPer) {
+        this.compratPer = compratPer;
     }
 
     @Override
