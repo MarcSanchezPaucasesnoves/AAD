@@ -1,3 +1,5 @@
+package cat.paucasesnovescifp.spaad;
+
 import cat.paucasesnovescifp.spaad.model.Especialitat;
 import cat.paucasesnovescifp.spaad.model.EspecialitatPK;
 import cat.paucasesnovescifp.spaad.model.Illa;
